@@ -1,36 +1,76 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# SmartLearn
 
-## Getting Started
+## Project Description
 
-First, run the development server:
+SmartLearn is a Smart School Learning and National Examination Revision
+Platform. It helps learners study learning materials, practise questions,
+take quizzes and track their learning progress.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Technologies Used
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- React
+- Next.js (App Router)
+- JavaScript
+- Tailwind CSS
+- Browser localStorage
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Main Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Homepage
+2. Navigation between pages
+3. User registration and login
+4. Student dashboard
+5. Learning subjects and topics
+6. Practice questions with answer checking
+7. Interactive quizzes with automatic marking
+8. Saved quiz results and followed subjects
+9. Responsive mobile navigation
 
-## Learn More
+## Subjects
 
-To learn more about Next.js, take a look at the following resources:
+- React Development
+- Machine Learning
+- Blockchain Technology
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `app/` — application pages and routes
+- `app/components/` — reusable components
+- `app/data/` — learning materials and questions
+- `app/subjects/` — subject and topic pages
+- `app/practice/` — practice questions
+- `app/quiz/` — interactive quizzes
+- `app/dashboard/` — student progress
 
-## Deploy on Vercel
+## Installation
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Clone or download the project.
+2. Open the project folder in the terminal.
+3. Install dependencies:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+   npm install
+
+4. Start the development server:
+
+   npm run dev
+
+5. Open http://localhost:3000 in your browser.
+
+## Data Storage
+
+The application uses browser localStorage to store demo user
+accounts, the logged-in user, followed subjects and quiz results.
+
+## Important Note
+
+This is an educational project. Its localStorage-based login
+is a classroom demonstration, not production authentication.
+
+## Author
+
+Niyogisubizo Maniragaba Athanase
+
+## Purpose
+
+This project was developed as part of the L5 SOD Vacation
+Innovation Challenge.
